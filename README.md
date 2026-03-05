@@ -1,0 +1,2 @@
+# Crowd-strike-assistance-natural-language-to-spl-
+AI-powered assistant that generates CrowdStrike SPL queries from natural language. Users describe their security requirement (e.g., detect IPs with more than 5 attempts or possible brute-force activity), and the agent automatically creates the correct SPL query.Designed to help SOC analysts and beginners perform threat hunting without SPL knowledge
